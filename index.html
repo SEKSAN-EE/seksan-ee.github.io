@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seksan Eiadkaew, Ph.D. | Radar and RF sensing</title>
+<meta name="description" content="Seksan Eiadkaew designs FMCW radar systems and intelligent signal processing for UAV detection, contactless human sensing and metasurface-assisted radar.">
+<meta property="og:title" content="Seksan Eiadkaew, Ph.D. | Radar and RF sensing">
+<meta property="og:description" content="FMCW radar, RF sensing and physics-aware AI. Each publication has a step-by-step 3D walkthrough of how it works.">
+<meta property="og:image" content="assets/img/portrait.jpg">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=IBM+Plex+Sans+Thai:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true">
+  <i class="a1"></i><i class="a2"></i><i class="a3"></i>
+  <svg viewBox="0 0 900 900" fill="none" stroke="rgba(20,21,23,.07)"><circle cx="450" cy="450" r="110"/><circle cx="450" cy="450" r="220"/><circle cx="450" cy="450" r="330"/><circle cx="450" cy="450" r="440"/><path d="M450 0v900M0 450h900M132 132l636 636M768 132 132 768"/></svg>
+</div>
+
+<header class="topnav">
+  <a class="brand" href="#about"><img src="assets/img/avatar.jpg" alt="" width="34" height="34"><span>Seksan Eiadkaew</span></a>
+  <nav class="nav" id="nav" aria-label="Sections">
+    <a href="#about" class="on">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#research">Research</a>
+    <a href="#projects">Projects</a>
+    <a href="#publications">Publications</a>
+    <a href="#awards">Awards</a>
+  </nav>
+  <div class="actions">
+    <a class="btn" href="assets/docs/CV-Seksan-Eiadkaew.pdf" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>CV</a>
+    <a class="btn dark" href="#contact">Contact</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="grid">
+      <div class="s7 fu">
+        <p class="eyebrow">Radar systems · RF sensing · Physics-aware AI</p>
+        <h1>Seksan<br>Eiadkaew<span>, Ph.D.</span></h1>
+        <p class="role"><b>Ph.D. in Electrical Engineering</b>, King Mongkut's University of Technology North Bangkok<br>
+          Research Center of Innovation Digital and Electromagnetic Technology (iDEMT)</p>
+        <p class="tagline">I build radar systems,<br><em>from the antenna to the algorithm.</em></p>
+        <p class="bio">I design and build FMCW radar systems end to end, from RF signal acquisition to the algorithms that detect, classify and localize targets in cluttered electromagnetic environments. My recent work covers drone detection among buildings, contactless fall and heart-rate sensing at 60&nbsp;GHz, and metasurfaces that extend radar coverage beyond line of sight. Next, I want to build physics-aware AI that uses what we know about scattering and Doppler signatures.</p>
+        <div class="linkrow" id="links"></div>
+      </div>
+      <div class="s5 fu">
+        <div class="portrait-wrap">
+          <div class="portrait"><img src="assets/img/portrait.jpg" alt="Portrait of Seksan Eiadkaew" width="1195" height="896"></div>
+          <p class="place">Bangkok, Thailand</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION & EXPERIENCE -->
+  <section class="block" id="experience">
+    <div class="sec-head fu"><div><p class="eyebrow">Background</p><h2>Education &amp; experience</h2></div></div>
+    <div class="card pad fu"><div class="rows" id="timeline"></div></div>
+  </section>
+
+  <!-- RESEARCH AREAS -->
+  <section class="block" id="research">
+    <div class="sec-head fu">
+      <div>
+        <p class="eyebrow">Research</p>
+        <h2>Current research areas</h2>
+        <p class="lede">One radar toolkit, from RF hardware to signal processing and machine learning, applied to three problems.</p>
+      </div>
+    </div>
+    <div class="areas" id="areas"></div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="block" id="projects">
+    <div class="sec-head fu"><div><p class="eyebrow">Funded research</p><h2>Selected research projects</h2></div></div>
+    <div class="card pad fu"><div class="rows" id="projList"></div></div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section class="block" id="publications">
+    <div class="sec-head fu">
+      <div>
+        <p class="eyebrow">Publications</p>
+        <h2>Selected publications</h2>
+        <p class="lede">Journal articles and conference papers. Open a paper to walk through how it works in a 3D scene.</p>
+      </div>
+      <div class="seg" id="pubFilter" role="tablist" aria-label="Filter publications">
+        <button class="on" data-f="all" role="tab" aria-selected="true">All<span class="c n"></span></button>
+        <button data-f="journal" role="tab" aria-selected="false">Journal<span class="c n"></span></button>
+        <button data-f="conference" role="tab" aria-selected="false">Conference<span class="c n"></span></button>
+      </div>
+    </div>
+    <div class="pubs" id="pubs"></div>
+  </section>
+
+  <!-- HONORS -->
+  <section class="block" id="awards">
+    <div class="sec-head fu"><div><p class="eyebrow">Recognition</p><h2>Honors &amp; awards</h2></div></div>
+    <div class="card pad fu"><div class="rows" id="honors"></div></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="block" id="contact">
+    <div class="contact fu">
+      <svg class="rings" viewBox="0 0 460 460" fill="none" stroke="#fff"><circle cx="230" cy="230" r="60"/><circle cx="230" cy="230" r="120"/><circle cx="230" cy="230" r="180"/><circle cx="230" cy="230" r="228"/></svg>
+      <div>
+        <p class="eyebrow" style="color:rgba(255,255,255,.55)">Contact</p>
+        <h2>Let's talk radar.</h2>
+        <p>For collaboration, talks, or questions about any of the work above, email is the best way to reach me.</p>
+      </div>
+      <div class="btns" id="contactBtns"></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Seksan Eiadkaew · Bangkok, Thailand</span>
+    <span>Paper figures © their publishers (IEEE, AGU), shown with credit for personal, non-commercial use · Last updated December 2026</span>
+  </footer>
+</main>
+
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

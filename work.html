@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publication | Seksan Eiadkaew</title>
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=IBM+Plex+Sans+Thai:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="assets/js/3d/boot.js"></script>
+</head>
+<body>
+<div class="ambient" aria-hidden="true">
+  <i class="a1"></i><i class="a2"></i><i class="a3"></i>
+  <svg viewBox="0 0 900 900" fill="none" stroke="rgba(20,21,23,.07)"><circle cx="450" cy="450" r="110"/><circle cx="450" cy="450" r="220"/><circle cx="450" cy="450" r="330"/><circle cx="450" cy="450" r="440"/><path d="M450 0v900M0 450h900M132 132l636 636M768 132 132 768"/></svg>
+</div>
+
+<header class="topnav">
+  <a class="brand" href="index.html"><img src="assets/img/avatar.jpg" alt="" width="34" height="34"><span>Seksan Eiadkaew</span></a>
+  <nav class="nav" id="nav" aria-label="Sections">
+    <a href="index.html#about">About</a>
+    <a href="index.html#experience">Experience</a>
+    <a href="index.html#research">Research</a>
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#publications" class="on">Publications</a>
+    <a href="index.html#awards">Awards</a>
+  </nav>
+  <div class="actions">
+    <a class="btn" href="assets/docs/CV-Seksan-Eiadkaew.pdf" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>CV</a>
+    <a class="btn dark" href="index.html#contact">Contact</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap" id="work">
+  <nav class="crumbs"><a href="index.html#publications" id="backLink">← All publications</a></nav>
+
+  <section class="work-hero fu">
+    <div class="grid">
+      <div class="s7">
+        <p class="eyebrow" id="wEyebrow"></p>
+        <h1 id="wTitle"></h1>
+        <p class="authors" id="wAuthors"></p>
+        <p class="venue" id="wVenue"></p>
+        <p class="lede" id="wOne"></p>
+        <div class="linkrow" id="wLinks"></div>
+      </div>
+      <div class="s5" id="wKey"></div>
+    </div>
+  </section>
+
+  <section class="card walk fu" id="wWalk">
+    <div class="stage" id="wStage">
+      <div class="head"><span class="chip dark">3D scene</span><span class="chip hint">Drag to rotate</span></div>
+    </div>
+    <aside class="steps" id="wSteps" hidden aria-label="How it works, step by step">
+      <p class="eyebrow">How it works, step by step</p>
+      <ol class="slist" id="wStepList"></ol>
+      <div class="sctl">
+        <button class="sb" id="wPrev" type="button" aria-label="Previous step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button>
+        <button class="sb play" id="wPlay" type="button" aria-label="Pause the walkthrough"></button>
+        <button class="sb" id="wNext" type="button" aria-label="Next step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
+        <span class="count" id="wCount"></span>
+      </div>
+    </aside>
+  </section>
+
+  <section class="block">
+    <div class="sec-head fu"><div><p class="eyebrow">From the paper</p><h2>Key results</h2></div></div>
+    <div class="grid results">
+      <div class="s7" id="wFig2"></div>
+      <div class="s5 kstack" id="wMetrics"></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="grid">
+      <div class="card pad s8 fu"><p class="eyebrow">Summary</p><p class="abstract" id="wAbs"></p></div>
+      <div class="card pad s4 fu"><p class="eyebrow">Keywords</p><div class="linkrow" style="margin-top:4px" id="wTags"></div></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="card pad fu"><p class="eyebrow">Cite this work</p><p class="cite" id="wCite"></p><button class="btn" id="wCopy"></button></div>
+  </section>
+
+  <section class="block pn fu" id="wPN"></section>
+
+  <footer>
+    <span>© 2026 Seksan Eiadkaew · Bangkok, Thailand</span>
+    <span>Figures are reproduced from the author's own papers with credit to the publisher, for personal, non-commercial use. Any other use needs the publisher's permission.</span>
+  </footer>
+</main>
+
+<dialog class="lightbox" id="lightbox"><button class="x" aria-label="Close">×</button><img alt=""><p></p></dialog>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/viz.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/work.js"></script>
+</body>
+</html>
